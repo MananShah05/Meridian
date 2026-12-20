@@ -260,6 +260,12 @@ export function MeridianOnboarding({ onViewChange, onSignIn }: MeridianOnboardin
                   title="What email should we know you by?"
                   sub="We use this only to sign you in and send important account alerts. No marketing noise, ever."
                 />
+                {onSignIn && (
+                  <button type="button" onClick={onSignIn}
+                    className="mt-5 rounded-xl border border-border px-4 py-3 text-sm font-semibold hover:bg-accent/10">
+                    Explore demo dashboard
+                  </button>
+                )}
                 <div className="mt-6 sm:mt-8 space-y-5">
                   <div className="relative">
                     <Mail className="absolute left-3.5 sm:left-4 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
